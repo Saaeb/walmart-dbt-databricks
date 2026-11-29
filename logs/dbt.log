@@ -1,0 +1,76 @@
+[0m13:08:45.024332 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71b7dfc5da90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71b7e1f9d450>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71b7de4e3c50>]}
+
+
+============================== 13:08:45.052133 | af7c8e79-8233-4845-b681-cf524014d7c6 ==============================
+[0m13:08:45.052133 [info ] [MainThread]: Running with dbt=1.12.7
+[0m13:08:45.052567 [debug] [MainThread]: running dbt with arguments {'no_print': 'None', 'use_colors': 'True', 'log_path': 'logs', 'log_cache_events': 'False', 'empty': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'indirect_selection': 'eager', 'invocation_command': 'dbt init', 'introspect': 'True', 'fail_fast': 'False', 'use_experimental_parser': 'False', 'version_check': 'True', 'write_json': 'True', 'printer_width': '80', 'cache_selected_only': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'profiles_dir': '/home/sam_m/.dbt', 'static_parser': 'True', 'debug': 'False', 'hints_enabled': 'True', 'quiet': 'False', 'maximum_seed_size_mib': '1', 'partial_parse': 'True'}
+[0m13:08:45.092315 [info ] [MainThread]: Creating dbt configuration folder at /home/sam_m/.dbt
+[0m13:09:43.286475 [debug] [MainThread]: Starter project path: /home/sam_m/DATA_PROJECT_DBT/.venv/lib/python3.13/site-packages/dbt/include/starter_project
+[0m13:09:43.299291 [info ] [MainThread]: Setting up your profile.
+[0m13:10:10.509709 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m13:10:10.510074 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m13:10:10.510290 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m13:16:25.690188 [info ] [MainThread]: Profile walmart_project written to /home/sam_m/.dbt/profiles.yml using target's profile_template.yml and your supplied values.
+[0m13:16:25.704585 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m13:16:25.705795 [info ] [MainThread]: dbt version: 1.12.7
+[0m13:16:25.706209 [info ] [MainThread]: python version: 3.13.13
+[0m13:16:25.706557 [info ] [MainThread]: python path: /home/sam_m/DATA_PROJECT_DBT/.venv/bin/python3
+[0m13:16:25.706965 [info ] [MainThread]: os info: Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39
+[0m13:16:25.755807 [info ] [MainThread]: Using profiles dir at /home/sam_m/.dbt
+[0m13:16:25.756169 [info ] [MainThread]: Using profiles.yml file at /home/sam_m/.dbt/profiles.yml
+[0m13:16:25.756392 [info ] [MainThread]: Using dbt_project.yml file at /home/sam_m/DATA_PROJECT_DBT/walmart_project/dbt_project.yml
+[0m13:16:25.756614 [info ] [MainThread]: adapter type: databricks
+[0m13:16:25.756798 [info ] [MainThread]: adapter version: 1.13.1
+[0m13:16:25.825529 [info ] [MainThread]: Configuration:
+[0m13:16:25.825895 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m13:16:25.826123 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m13:16:25.826427 [info ] [MainThread]: Required dependencies:
+[0m13:16:25.826716 [debug] [MainThread]: Executing "git --help"
+[0m13:16:25.836670 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:16:25.837065 [debug] [MainThread]: STDERR: "b''"
+[0m13:16:25.837279 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:16:25.837490 [info ] [MainThread]: Connection:
+[0m13:16:25.837698 [info ] [MainThread]:   host: dbc-d411631f-a0d0.cloud.databricks.com
+[0m13:16:25.837934 [info ] [MainThread]:   http_path: /sql/1.0/warehouses/cbb93fd7accfaf52
+[0m13:16:25.838171 [info ] [MainThread]:   catalog: walmart
+[0m13:16:25.838430 [info ] [MainThread]:   schema: default
+[0m13:16:25.838869 [info ] [MainThread]: Registered adapter: databricks=1.13.1
+[0m13:16:25.903446 [debug] [MainThread]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=debug) - Creating connection
+[0m13:16:25.903732 [debug] [MainThread]: Acquiring new databricks connection 'debug'
+[0m13:16:26.144694 [info ] [MainThread]: Databricks adapter:   SPOG host (host_type='workspace'): no
+[0m13:16:26.145475 [info ] [MainThread]: Databricks adapter:   workspace_id (from ?o= in http_path): None
+[0m13:16:26.146384 [info ] [MainThread]: Databricks adapter:   databricks-sql-connector version: 4.9.0 (supported)
+[0m13:16:26.147094 [info ] [MainThread]: Databricks adapter:   databricks-sdk version: 0.157.0 (supported)
+[0m13:16:26.147833 [debug] [MainThread]: Using databricks connection "debug"
+[0m13:16:26.148337 [debug] [MainThread]: On debug: select 1 as id
+[0m13:16:26.148761 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m13:16:27.994477 [debug] [MainThread]: Databricks adapter: Connection(session-id=01f1e769-ffef-1ec3-8a08-c02eb0b77ca4) - Created
+[0m13:16:31.802616 [debug] [MainThread]: SQL status: OK in 5.650 seconds
+[0m13:16:31.805393 [debug] [MainThread]: Databricks adapter: Cursor(session-id=01f1e769-ffef-1ec3-8a08-c02eb0b77ca4, command-id=01f1e76a-0026-1c8e-b4fa-807d52bdb434) - Closing
+[0m13:16:31.967790 [debug] [MainThread]: On debug: Close
+[0m13:16:31.968194 [debug] [MainThread]: Databricks adapter: Connection(session-id=01f1e769-ffef-1ec3-8a08-c02eb0b77ca4) - Closing
+[0m13:16:32.057408 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m13:16:32.058231 [info ] [MainThread]: [32mAll checks passed![0m
+[0m13:16:32.058979 [info ] [MainThread]: Your new dbt project "walmart_project" was created!
+Initialized new project in /home/sam_m/DATA_PROJECT_DBT/walmart_project/walmart_project
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m13:16:32.060656 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 453.37576, "process_in_blocks": "306408", "process_kernel_time": 1.036415, "process_mem_max_rss": "338044", "process_out_blocks": "71344", "process_user_time": 6.378591}
+[0m13:16:32.062054 [debug] [MainThread]: Command `dbt init` succeeded at 13:16:32.061657 after 453.38 seconds
+[0m13:16:32.062935 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71b79b737100>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71b7de5be7b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71b79b67fdf0>]}
+[0m13:16:32.063974 [debug] [MainThread]: Flushing usage events
+[0m13:16:32.263863 [debug] [MainThread]: An error was encountered while trying to flush usage events
